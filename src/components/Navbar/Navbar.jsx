@@ -139,15 +139,7 @@ const Navbar = () => {
             Series
           </li>
         
-        <li
-          className={activeTab === "Videojuegos" ? "active" : ""}
-          onClick={() => {
-            navigate("/videojuegos");
-            setActiveTab("Videojuegos");
-          }}
-        >
-          Videojuegos
-        </li>
+     
           <li
             className={activeTab === "Mi lista" ? "active" : ""}
             onClick={() => setActiveTab("Mi lista")}
