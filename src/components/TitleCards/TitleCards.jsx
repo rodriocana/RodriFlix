@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './TitleCards.css';
-import './GameCards.css';
+import './Gamecards.css';
 
 const TitleCards = ({ title, category, type = "movie", watchProviderId }) => {
   const [apiData, setApiData] = useState([]);
