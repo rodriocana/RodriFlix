@@ -13,6 +13,14 @@ import { initializeApp } from "firebase/app";
      measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
    };
 
+console.log("Firebase API Key cargada:",
+  !!import.meta.env.VITE_FIREBASE_API_KEY
+);
+
+console.log("Firebase API Key empieza por:",
+  import.meta.env.VITE_FIREBASE_API_KEY?.substring(0, 6)
+);
+
    const app = initializeApp(firebaseConfig);
 
    const auth = getAuth(app);
